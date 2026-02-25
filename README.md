@@ -1,4 +1,4 @@
-Projeto Formulário
+
 
 Este repositório contém um formulário web simples criado com HTML e CSS. O objetivo é demonstrar a implementação de uma interface de formulário responsiva e estilizada para coleta de dados do usuário.
 
@@ -20,7 +20,6 @@ Preencha o formulário conforme os campos definidos.
 
 Tecnologias
 
-Este projeto foi desenvolvido com:
 
 HTML
 
